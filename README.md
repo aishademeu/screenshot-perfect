@@ -1,24 +1,32 @@
 # Screenshot Perfect
 
-Implement exactly the screenshot and nothing else
+A Lovable-built frontend prototype based on a simple product brief: recreate a supplied reference screenshot as closely as possible and avoid unrelated interface changes.
 
-This project was built with [Lovable](https://lovable.dev).
+## Scope
 
-## Build with Lovable
+- Treat the provided reference as the source of truth for layout and visual hierarchy.
+- Keep changes focused on matching the requested interface.
+- Do not claim functionality or integrations that have not been implemented and tested.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/23d90ae5-7fcf-4962-b1f2-5842e3e02001).
+## Technology
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+The project uses a TypeScript / React web stack. See `package.json` for the exact dependencies and available scripts.
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+npm install
 npm run dev
 ```
+
+Useful checks:
+
+```sh
+npm run lint
+npm run test
+npm run build
+```
+
+## Status
+
+This repository is a prototype. Detailed product behavior and validation status should be documented when the reference design and acceptance criteria are available.
